@@ -1,0 +1,34 @@
+
+# Core
+torch
+transformers
+accelerate
+
+# Fine-tuning
+peft
+trl
+datasets
+bitsandbytes
+
+# Embeddings and retrieval
+sentence-transformers
+faiss-cpu
+
+# Knowledge graph
+networkx
+pyvis
+
+# Interface and visualization
+gradio
+plotly
+
+# Backend and database
+fastapi
+uvicorn
+sqlalchemy
+
+# Utilities
+pandas
+numpy
+pydantic
+python-dotenv

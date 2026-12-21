@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# ECHO local database
+database/*.db
+database/*.db-journal
+
+# Model files and checkpoints
+models/
+checkpoints/
+
+# Generated Python cache
+__pycache__/
+*.py[cod]

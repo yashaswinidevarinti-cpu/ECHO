@@ -1,0 +1,155 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 750px;
+                 background-color: #111827;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#22C55E", "font": {"color": "white"}, "id": "4958a1be-1da7-443f-9953-050f0d09e301", "label": "I decided to improve my Python skil...", "shape": "dot", "size": 20, "title": "I decided to improve my Python skills by working on data science projects."}, {"color": "#3B82F6", "font": {"color": "white"}, "id": "eb00fc2d-fe89-4008-b210-f73991ce692c", "label": "I struggled when trying to complete...", "shape": "dot", "size": 20, "title": "I struggled when trying to complete a project without planning its architecture first."}, {"color": "#EC4899", "font": {"color": "white"}, "id": "21aff625-2741-412b-94b5-ad4c8e0eb2e7", "label": "I prefer exploring different techni...", "shape": "dot", "size": 20, "title": "I prefer exploring different technical approaches before choosing one."}, {"color": "#A855F7", "font": {"color": "white"}, "id": "203014d2-e94a-4a00-bf09-8b0faad172be", "label": "Breaking a large programming proble...", "shape": "dot", "size": 20, "title": "Breaking a large programming problem into smaller tasks makes it easier to solve."}, {"color": "#F59E0B", "font": {"color": "white"}, "id": "63796035-d8e9-45ba-9047-1fe8685378f0", "label": "I believe understanding the fundame...", "shape": "dot", "size": 20, "title": "I believe understanding the fundamentals is important before using advanced frameworks."}, {"color": "#3B82F6", "font": {"color": "white"}, "id": "4e0dcff8-44df-436e-900c-9cff68914ada", "label": "During a team project, dividing tas...", "shape": "dot", "size": 20, "title": "During a team project, dividing tasks clearly helped us complete work more efficiently."}, {"color": "#22C55E", "font": {"color": "white"}, "id": "217b30c3-53c9-4cd1-a0ba-404f2153becd", "label": "I chose to explore machine learning...", "shape": "dot", "size": 20, "title": "I chose to explore machine learning because I want to understand how intelligent systems work."}, {"color": "#EC4899", "font": {"color": "white"}, "id": "6d16d5be-9f30-4c73-858b-45a9b9bda25f", "label": "I prefer learning technical concept...", "shape": "dot", "size": 20, "title": "I prefer learning technical concepts by building practical projects."}, {"color": "#EC4899", "font": {"color": "white"}, "id": "e20087c3-d01c-4810-8828-74af5ed465ab", "label": "I enjoy building practical machine ...", "shape": "dot", "size": 20, "title": "I enjoy building practical machine learning projects."}, {"color": "#EC4899", "font": {"color": "white"}, "id": "9bfb7756-0e59-4d0e-8bd3-a66cfa6a5de3", "label": "I enjoy solving problems by buildin...", "shape": "dot", "size": 20, "title": "I enjoy solving problems by building practical applications."}, {"color": "#EC4899", "font": {"color": "white"}, "id": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2", "label": "I learn technical concepts better b...", "shape": "dot", "size": 20, "title": "I learn technical concepts better by building practical projects."}, {"color": "#EC4899", "font": {"color": "white"}, "id": "352990f4-3ace-42dd-8574-7ab38d09af92", "label": "I prefer studying theoretical conce...", "shape": "dot", "size": 20, "title": "I prefer studying theoretical concepts before practical work."}]);
+                  edges = new vis.DataSet([{"arrows": "to", "color": "#60A5FA", "from": "4958a1be-1da7-443f-9953-050f0d09e301", "title": "SEMANTICALLY_SIMILAR_TO", "to": "e20087c3-d01c-4810-8828-74af5ed465ab"}, {"arrows": "to", "color": "#22C55E", "from": "eb00fc2d-fe89-4008-b210-f73991ce692c", "title": "POTENTIALLY_LEADS_TO", "to": "203014d2-e94a-4a00-bf09-8b0faad172be"}, {"arrows": "to", "color": "#60A5FA", "from": "21aff625-2741-412b-94b5-ad4c8e0eb2e7", "title": "SEMANTICALLY_SIMILAR_TO", "to": "63796035-d8e9-45ba-9047-1fe8685378f0"}, {"arrows": "to", "color": "#60A5FA", "from": "21aff625-2741-412b-94b5-ad4c8e0eb2e7", "title": "SEMANTICALLY_SIMILAR_TO", "to": "6d16d5be-9f30-4c73-858b-45a9b9bda25f"}, {"arrows": "to", "color": "#60A5FA", "from": "21aff625-2741-412b-94b5-ad4c8e0eb2e7", "title": "SEMANTICALLY_SIMILAR_TO", "to": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2"}, {"arrows": "to", "color": "#60A5FA", "from": "21aff625-2741-412b-94b5-ad4c8e0eb2e7", "title": "SEMANTICALLY_SIMILAR_TO", "to": "352990f4-3ace-42dd-8574-7ab38d09af92"}, {"arrows": "to", "color": "#60A5FA", "from": "203014d2-e94a-4a00-bf09-8b0faad172be", "title": "SEMANTICALLY_SIMILAR_TO", "to": "4e0dcff8-44df-436e-900c-9cff68914ada"}, {"arrows": "to", "color": "#F59E0B", "from": "63796035-d8e9-45ba-9047-1fe8685378f0", "title": "MAY_INFLUENCE", "to": "4958a1be-1da7-443f-9953-050f0d09e301"}, {"arrows": "to", "color": "#F59E0B", "from": "63796035-d8e9-45ba-9047-1fe8685378f0", "title": "MAY_INFLUENCE", "to": "217b30c3-53c9-4cd1-a0ba-404f2153becd"}, {"arrows": "to", "color": "#60A5FA", "from": "63796035-d8e9-45ba-9047-1fe8685378f0", "title": "SEMANTICALLY_SIMILAR_TO", "to": "6d16d5be-9f30-4c73-858b-45a9b9bda25f"}, {"arrows": "to", "color": "#60A5FA", "from": "63796035-d8e9-45ba-9047-1fe8685378f0", "title": "SEMANTICALLY_SIMILAR_TO", "to": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2"}, {"arrows": "to", "color": "#60A5FA", "from": "63796035-d8e9-45ba-9047-1fe8685378f0", "title": "SEMANTICALLY_SIMILAR_TO", "to": "352990f4-3ace-42dd-8574-7ab38d09af92"}, {"arrows": "to", "color": "#22C55E", "from": "4e0dcff8-44df-436e-900c-9cff68914ada", "title": "POTENTIALLY_LEADS_TO", "to": "203014d2-e94a-4a00-bf09-8b0faad172be"}, {"arrows": "to", "color": "#60A5FA", "from": "217b30c3-53c9-4cd1-a0ba-404f2153becd", "title": "SEMANTICALLY_SIMILAR_TO", "to": "6d16d5be-9f30-4c73-858b-45a9b9bda25f"}, {"arrows": "to", "color": "#60A5FA", "from": "217b30c3-53c9-4cd1-a0ba-404f2153becd", "title": "SEMANTICALLY_SIMILAR_TO", "to": "e20087c3-d01c-4810-8828-74af5ed465ab"}, {"arrows": "to", "color": "#60A5FA", "from": "217b30c3-53c9-4cd1-a0ba-404f2153becd", "title": "SEMANTICALLY_SIMILAR_TO", "to": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2"}, {"arrows": "to", "color": "#60A5FA", "from": "6d16d5be-9f30-4c73-858b-45a9b9bda25f", "title": "SEMANTICALLY_SIMILAR_TO", "to": "e20087c3-d01c-4810-8828-74af5ed465ab"}, {"arrows": "to", "color": "#60A5FA", "from": "6d16d5be-9f30-4c73-858b-45a9b9bda25f", "title": "SEMANTICALLY_SIMILAR_TO", "to": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2"}, {"arrows": "to", "color": "#60A5FA", "from": "6d16d5be-9f30-4c73-858b-45a9b9bda25f", "title": "SEMANTICALLY_SIMILAR_TO", "to": "352990f4-3ace-42dd-8574-7ab38d09af92"}, {"arrows": "to", "color": "#A78BFA", "from": "6d16d5be-9f30-4c73-858b-45a9b9bda25f", "title": "RELATED_MEMORY", "to": "21aff625-2741-412b-94b5-ad4c8e0eb2e7"}, {"arrows": "to", "color": "#60A5FA", "from": "e20087c3-d01c-4810-8828-74af5ed465ab", "title": "SEMANTICALLY_SIMILAR_TO", "to": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2"}, {"arrows": "to", "color": "#A78BFA", "from": "e20087c3-d01c-4810-8828-74af5ed465ab", "title": "RELATED_MEMORY", "to": "6d16d5be-9f30-4c73-858b-45a9b9bda25f"}, {"arrows": "to", "color": "#60A5FA", "from": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2", "title": "SEMANTICALLY_SIMILAR_TO", "to": "352990f4-3ace-42dd-8574-7ab38d09af92"}, {"arrows": "to", "color": "#A78BFA", "from": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2", "title": "RELATED_MEMORY", "to": "e20087c3-d01c-4810-8828-74af5ed465ab"}, {"arrows": "to", "color": "#EC4899", "from": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2", "title": "REINFORCEMENT", "to": "6d16d5be-9f30-4c73-858b-45a9b9bda25f"}, {"arrows": "to", "color": "#A78BFA", "from": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2", "title": "RELATED_MEMORY", "to": "21aff625-2741-412b-94b5-ad4c8e0eb2e7"}, {"arrows": "to", "color": "#F97316", "from": "352990f4-3ace-42dd-8574-7ab38d09af92", "title": "POSSIBLE_CHANGE", "to": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2"}, {"arrows": "to", "color": "#F97316", "from": "352990f4-3ace-42dd-8574-7ab38d09af92", "title": "POSSIBLE_CHANGE", "to": "e20087c3-d01c-4810-8828-74af5ed465ab"}, {"arrows": "to", "color": "#F97316", "from": "352990f4-3ace-42dd-8574-7ab38d09af92", "title": "POSSIBLE_CHANGE", "to": "6d16d5be-9f30-4c73-858b-45a9b9bda25f"}, {"arrows": "to", "color": "#A78BFA", "from": "352990f4-3ace-42dd-8574-7ab38d09af92", "title": "RELATED_MEMORY", "to": "21aff625-2741-412b-94b5-ad4c8e0eb2e7"}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "enabled": true,
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>
