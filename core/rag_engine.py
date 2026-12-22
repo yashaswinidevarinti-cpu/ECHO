@@ -1,4 +1,4 @@
-
+from core.graph_context import build_graph_context
 import torch
 
 from core.retrieval_engine import retrieve_memories
@@ -209,4 +209,121 @@ Answer using the supplied evidence.
     return {
         "answer": answer.strip(),
         "supporting_memories": memories
+    }
+
+
+
+def generate_graph_rag_response(
+    query,
+    model,
+    tokenizer,
+    top_k=5,
+    threshold=0.30
+):
+    # STEP 1: Retrieve relevant memories
+    memories = retrieve_memories(
+        query=query,
+        top_k=top_k,
+        threshold=threshold
+    )
+
+    if not memories:
+        return {
+            "answer": "Insufficient relevant memories.",
+            "supporting_memories": [],
+            "graph_context": ""
+        }
+
+    # STEP 2: Construct chronological context
+    temporal_context = build_temporal_context(memories)
+
+    # STEP 3: Retrieve graph-based evidence
+    graph_context = build_graph_context(memories)
+
+    # STEP 4: Define model instructions
+    system_prompt = """
+You are ECHO, a personal memory reflection assistant.
+
+Answer using only the supplied memories.
+
+Distinguish earlier memories from later memories.
+Mention relevant dates.
+
+Use graph relationships as supporting clues,
+not as confirmed facts.
+
+POSSIBLE_CHANGE indicates a potential change,
+not a proven change.
+
+REINFORCEMENT indicates that memories may
+support a consistent preference.
+
+Do not invent reasons for changes.
+Consider whether preferences can coexist.
+
+Address the user as "you", not "I".
+Cite supporting memories using [M1], [M2], etc.
+
+Keep the response concise and acknowledge uncertainty.
+"""
+
+    # STEP 5: Combine all available evidence
+    user_prompt = f"""
+Question:
+{query}
+
+Chronological memories:
+{temporal_context}
+
+Graph relationship evidence:
+{graph_context}
+
+Answer the question using the memories,
+dates and relationship candidates.
+"""
+
+    messages = [
+        {
+            "role": "system",
+            "content": system_prompt
+        },
+        {
+            "role": "user",
+            "content": user_prompt
+        }
+    ]
+
+    # STEP 6: Prepare model input
+    prompt = tokenizer.apply_chat_template(
+        messages,
+        tokenize=False,
+        add_generation_prompt=True,
+        enable_thinking=False
+    )
+
+    inputs = tokenizer(
+        prompt,
+        return_tensors="pt"
+    ).to(model.device)
+
+    # STEP 7: Generate the response
+    with torch.inference_mode():
+
+        outputs = model.generate(
+            **inputs,
+            max_new_tokens=250,
+            do_sample=False
+        )
+
+    # STEP 8: Decode generated text
+    answer = tokenizer.decode(
+        outputs[0][inputs["input_ids"].shape[1]:],
+        skip_special_tokens=True
+    )
+
+    return {
+        "answer": answer.strip(),
+        "supporting_memories": memories,
+        "temporal_context": temporal_context,
+        "graph_context": graph_context
     }

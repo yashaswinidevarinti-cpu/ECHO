@@ -72,3 +72,59 @@ def retrieve_memory_relationships(memories):
         relationships.append(relationship)
 
     return relationships
+
+
+
+def build_graph_context(memories):
+    """
+    Convert relevant graph relationships into
+    structured natural-language evidence for an LLM.
+    """
+
+    relationships = retrieve_memory_relationships(
+        memories
+    )
+
+    important_types = {
+        "POSSIBLE_CHANGE",
+        "REINFORCEMENT",
+        "CONTRADICTION_CANDIDATE"
+    }
+
+    selected_relationships = [
+        relationship
+        for relationship in relationships
+        if relationship["relationship_type"]
+        in important_types
+    ]
+
+    if not selected_relationships:
+        return "No significant relationship candidates found."
+
+    context = "DETECTED MEMORY RELATIONSHIPS\n"
+
+    context += (
+        "Unverified relationships are algorithmic "
+        "suggestions, not confirmed conclusions.\n"
+    )
+
+    for relationship in selected_relationships:
+
+        source = relationship["source_label"]
+        target = relationship["target_label"]
+        relation = relationship["relationship_type"]
+
+        status = (
+            "Verified"
+            if relationship["verified"]
+            else "Unverified candidate"
+        )
+
+        context += f"""
+Source memory: [{source}]
+Target memory: [{target}]
+Relationship: {relation}
+Status: {status}
+"""
+
+    return context
