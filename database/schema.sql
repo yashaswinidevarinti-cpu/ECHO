@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS memories (
 
 embedding TEXT,
 
-created_at TEXT DEFAULT CURRENT_TIMESTAMP
+
 
     created_at TEXT DEFAULT CURRENT_TIMESTAMP
 );
