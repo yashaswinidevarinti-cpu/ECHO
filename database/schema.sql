@@ -22,8 +22,12 @@ CREATE TABLE IF NOT EXISTS memories (
     source TEXT,
 
     confidence REAL DEFAULT 1.0 CHECK (
-        confidence >= 0 AND confidence <= 1
-    ),
+    confidence >= 0 AND confidence <= 1
+),
+
+embedding TEXT,
+
+created_at TEXT DEFAULT CURRENT_TIMESTAMP
 
     created_at TEXT DEFAULT CURRENT_TIMESTAMP
 );
