@@ -1,0 +1,122 @@
+[
+    {
+        "memory_id": "4958a1be-1da7-443f-9953-050f0d09e301",
+        "content": "I decided to improve my Python skills by working on data science projects.",
+        "category": "decision",
+        "timestamp": "2026-12-21T08:46:43.822520+00:00",
+        "tags": "[\"Python\", \"data science\"]",
+        "source": "Synthetic ECHO demo dataset",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:46:43"
+    },
+    {
+        "memory_id": "eb00fc2d-fe89-4008-b210-f73991ce692c",
+        "content": "I struggled when trying to complete a project without planning its architecture first.",
+        "category": "experience",
+        "timestamp": "2026-12-21T08:46:43.778188+00:00",
+        "tags": "[\"planning\", \"software development\"]",
+        "source": "Synthetic ECHO demo dataset",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:46:43"
+    },
+    {
+        "memory_id": "21aff625-2741-412b-94b5-ad4c8e0eb2e7",
+        "content": "I prefer exploring different technical approaches before choosing one.",
+        "category": "preference",
+        "timestamp": "2026-12-21T08:46:43.734442+00:00",
+        "tags": "[\"decision making\", \"technology\"]",
+        "source": "Synthetic ECHO demo dataset",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:46:43"
+    },
+    {
+        "memory_id": "203014d2-e94a-4a00-bf09-8b0faad172be",
+        "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+        "category": "lesson",
+        "timestamp": "2026-12-21T08:46:43.691781+00:00",
+        "tags": "[\"programming\", \"problem solving\"]",
+        "source": "Synthetic ECHO demo dataset",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:46:43"
+    },
+    {
+        "memory_id": "63796035-d8e9-45ba-9047-1fe8685378f0",
+        "content": "I believe understanding the fundamentals is important before using advanced frameworks.",
+        "category": "assumption",
+        "timestamp": "2026-12-21T08:46:43.652516+00:00",
+        "tags": "[\"learning\", \"fundamentals\"]",
+        "source": "Synthetic ECHO demo dataset",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:46:43"
+    },
+    {
+        "memory_id": "4e0dcff8-44df-436e-900c-9cff68914ada",
+        "content": "During a team project, dividing tasks clearly helped us complete work more efficiently.",
+        "category": "experience",
+        "timestamp": "2026-12-21T08:46:43.609085+00:00",
+        "tags": "[\"teamwork\", \"project\"]",
+        "source": "Synthetic ECHO demo dataset",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:46:43"
+    },
+    {
+        "memory_id": "217b30c3-53c9-4cd1-a0ba-404f2153becd",
+        "content": "I chose to explore machine learning because I want to understand how intelligent systems work.",
+        "category": "decision",
+        "timestamp": "2026-12-21T08:46:43.559596+00:00",
+        "tags": "[\"machine learning\", \"career\"]",
+        "source": "Synthetic ECHO demo dataset",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:46:43"
+    },
+    {
+        "memory_id": "6d16d5be-9f30-4c73-858b-45a9b9bda25f",
+        "content": "I prefer learning technical concepts by building practical projects.",
+        "category": "preference",
+        "timestamp": "2026-12-21T08:46:43.489978+00:00",
+        "tags": "[\"learning\", \"projects\"]",
+        "source": "Synthetic ECHO demo dataset",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:46:43"
+    },
+    {
+        "memory_id": "e20087c3-d01c-4810-8828-74af5ed465ab",
+        "content": "I enjoy building practical machine learning projects.",
+        "category": "preference",
+        "timestamp": "2026-12-21T08:36:16.753768+00:00",
+        "tags": "[\"learning\", \"ML\"]",
+        "source": "ECHO test",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:36:16"
+    },
+    {
+        "memory_id": "9bfb7756-0e59-4d0e-8bd3-a66cfa6a5de3",
+        "content": "I enjoy solving problems by building practical applications.",
+        "category": "preference",
+        "timestamp": "2026-12-21T08:33:00.460037+00:00",
+        "tags": "[\"learning\", \"programming\"]",
+        "source": "ECHO demo",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 08:33:00"
+    },
+    {
+        "memory_id": "e92ac793-3f3c-4c13-aaf0-bf59282d93a2",
+        "content": "I learn technical concepts better by building practical projects.",
+        "category": "preference",
+        "timestamp": "2026-12-15T10:00:00+00:00",
+        "tags": "[\"learning\", \"projects\"]",
+        "source": "Synthetic temporal test",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 17:24:00"
+    },
+    {
+        "memory_id": "352990f4-3ace-42dd-8574-7ab38d09af92",
+        "content": "I prefer studying theoretical concepts before practical work.",
+        "category": "preference",
+        "timestamp": "2025-01-15T10:00:00+00:00",
+        "tags": "[\"learning\", \"study\"]",
+        "source": "Synthetic temporal test",
+        "confidence": 1.0,
+        "created_at": "2026-12-21 17:24:00"
+    }
+]
