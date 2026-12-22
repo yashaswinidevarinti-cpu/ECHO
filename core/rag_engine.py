@@ -113,3 +113,100 @@ and recent memories.
         "supporting_memories": memories,
         "temporal_context": temporal_context
     }
+
+
+def generate_basic_rag_response(
+    query,
+    model,
+    tokenizer,
+    top_k=5,
+    threshold=0.30
+):
+    # 1. Retrieve relevant memories
+    memories = retrieve_memories(
+        query=query,
+        top_k=top_k,
+        threshold=threshold
+    )
+
+    if not memories:
+        return {
+            "answer": "Insufficient relevant memories.",
+            "supporting_memories": []
+        }
+
+    # 2. Build context in similarity-ranked order
+    context = ""
+
+    for i, memory in enumerate(memories, 1):
+        context += f"""
+[M{i}]
+Content: {memory['content']}
+Category: {memory['category']}
+Timestamp: {memory['timestamp']}
+Similarity: {memory['similarity']:.4f}
+Source: {memory['source']}
+"""
+
+    # 3. Construct instructions
+    system_prompt = """
+You are ECHO, a personal memory reflection assistant.
+
+Answer the question using only the supplied evidence.
+Do not invent personal information.
+Cite supporting memories using [M1], [M2], etc.
+Address the user in the second person.
+Acknowledge insufficient or conflicting evidence.
+Keep your response concise and clear.
+"""
+
+    messages = [
+        {
+            "role": "system",
+            "content": system_prompt
+        },
+        {
+            "role": "user",
+            "content": f"""
+Question:
+{query}
+
+Retrieved memories:
+{context}
+
+Answer using the supplied evidence.
+"""
+        }
+    ]
+
+    # 4. Format and tokenize the prompt
+    prompt = tokenizer.apply_chat_template(
+        messages,
+        tokenize=False,
+        add_generation_prompt=True,
+        enable_thinking=False
+    )
+
+    inputs = tokenizer(
+        prompt,
+        return_tensors="pt"
+    ).to(model.device)
+
+    # 5. Generate the answer
+    with torch.inference_mode():
+        outputs = model.generate(
+            **inputs,
+            max_new_tokens=250,
+            do_sample=False
+        )
+
+    # 6. Decode the answer
+    answer = tokenizer.decode(
+        outputs[0][inputs["input_ids"].shape[1]:],
+        skip_special_tokens=True
+    )
+
+    return {
+        "answer": answer.strip(),
+        "supporting_memories": memories
+    }
