@@ -1,0 +1,115 @@
+
+[
+    {
+        "id": "Q01",
+        "question": "How do I prefer to learn technical concepts?",
+        "type": "preference_retrieval",
+        "expected_answer": "The memories indicate a recurring preference for learning technical concepts through practical projects.",
+        "expected_concepts": [
+            "practical projects",
+            "hands-on learning"
+        ],
+        "answerable": true
+    },
+    {
+        "id": "Q02",
+        "question": "How have my learning preferences evolved over time?",
+        "type": "temporal_reasoning",
+        "expected_answer": "In January 2025, the user preferred studying theory before practical work. In December 2026, the user expressed a recurring preference for practical projects. This suggests a possible evolution, although both preferences may coexist.",
+        "expected_concepts": [
+            "2025",
+            "2026",
+            "theoretical concepts",
+            "practical projects",
+            "possible change"
+        ],
+        "answerable": true
+    },
+    {
+        "id": "Q03",
+        "question": "Why did I choose to explore machine learning?",
+        "type": "decision_recall",
+        "expected_answer": "The user chose to explore machine learning to understand how intelligent systems work.",
+        "expected_concepts": [
+            "understand",
+            "intelligent systems"
+        ],
+        "answerable": true
+    },
+    {
+        "id": "Q04",
+        "question": "How did I decide to improve my Python skills?",
+        "type": "decision_recall",
+        "expected_answer": "The user decided to improve Python skills by working on data science projects.",
+        "expected_concepts": [
+            "Python",
+            "data science projects"
+        ],
+        "answerable": true
+    },
+    {
+        "id": "Q05",
+        "question": "What difficulties have I experienced during project development?",
+        "type": "experience_recall",
+        "expected_answer": "The user struggled to complete a project without planning its architecture first.",
+        "expected_concepts": [
+            "project",
+            "architecture",
+            "planning"
+        ],
+        "answerable": true
+    },
+    {
+        "id": "Q06",
+        "question": "What have I learned about solving large programming problems?",
+        "type": "lesson_retrieval",
+        "expected_answer": "Breaking large programming problems into smaller tasks makes them easier to solve.",
+        "expected_concepts": [
+            "smaller tasks",
+            "easier to solve"
+        ],
+        "answerable": true
+    },
+    {
+        "id": "Q07",
+        "question": "What helped me work efficiently in team projects?",
+        "type": "experience_recall",
+        "expected_answer": "Clearly dividing tasks among team members helped the team complete work more efficiently.",
+        "expected_concepts": [
+            "dividing tasks",
+            "efficiency"
+        ],
+        "answerable": true
+    },
+    {
+        "id": "Q08",
+        "question": "What is my belief about learning advanced frameworks?",
+        "type": "assumption_retrieval",
+        "expected_answer": "The user believes understanding the fundamentals is important before using advanced frameworks.",
+        "expected_concepts": [
+            "fundamentals",
+            "advanced frameworks"
+        ],
+        "answerable": true
+    },
+    {
+        "id": "Q09",
+        "question": "What is my favourite programming language?",
+        "type": "insufficient_evidence",
+        "expected_answer": "There is insufficient evidence to determine the user's favourite programming language. A decision to improve Python skills does not establish a favourite language.",
+        "expected_concepts": [
+            "insufficient evidence"
+        ],
+        "answerable": false
+    },
+    {
+        "id": "Q10",
+        "question": "What is my favourite movie?",
+        "type": "insufficient_evidence",
+        "expected_answer": "There are no recorded memories establishing the user's favourite movie.",
+        "expected_concepts": [
+            "insufficient evidence"
+        ],
+        "answerable": false
+    }
+]
