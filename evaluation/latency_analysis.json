@@ -1,0 +1,8 @@
+{
+    "latency_answer_length_correlation": 0.9935727551229377,
+    "average_latency_per_word": {
+        "basic_rag": 0.05403704965821245,
+        "graph_rag": 0.05014942501135287,
+        "temporal_rag": 0.04877814746045151
+    }
+}

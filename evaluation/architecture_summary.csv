@@ -1,0 +1,4 @@
+architecture,semantic_similarity,concept_coverage,citation_validity,latency_seconds
+basic_rag,0.6129,0.62,1.0,2.3185
+graph_rag,0.6457,0.62,1.0,2.7342
+temporal_rag,0.594,0.67,1.0,5.6409

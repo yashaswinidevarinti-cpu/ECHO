@@ -1,0 +1,2174 @@
+[
+    {
+        "question_id": "Q01",
+        "question": "How do I prefer to learn technical concepts?",
+        "question_type": "preference_retrieval",
+        "architecture": "basic_rag",
+        "expected_answer": "The memories indicate a recurring preference for learning technical concepts through practical projects.",
+        "expected_concepts": [
+            "practical projects",
+            "hands-on learning"
+        ],
+        "answerable": true,
+        "generated_answer": "I prefer learning technical concepts by building practical projects [M1]. I also enjoy solving problems by building practical applications [M5]. I prefer exploring different technical approaches before choosing one [M3]. I prefer studying theoretical concepts before practical work [M4].",
+        "supporting_memories": [
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.8508844375610352
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.7825148105621338
+            },
+            {
+                "memory_id": "9ad33101-3348-4b9d-a82d-fd265b48416f",
+                "content": "I prefer exploring different technical approaches before choosing one.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.734442+00:00",
+                "tags": [
+                    "decision making",
+                    "technology"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.6460147500038147
+            },
+            {
+                "memory_id": "6193e417-73a8-44c0-a090-dd9990e2cc3c",
+                "content": "I prefer studying theoretical concepts before practical work.",
+                "category": "preference",
+                "timestamp": "2025-01-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "study"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.5789960622787476
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.4624366760253906
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 2.9594
+    },
+    {
+        "question_id": "Q01",
+        "question": "How do I prefer to learn technical concepts?",
+        "question_type": "preference_retrieval",
+        "architecture": "temporal_rag",
+        "expected_answer": "The memories indicate a recurring preference for learning technical concepts through practical projects.",
+        "expected_concepts": [
+            "practical projects",
+            "hands-on learning"
+        ],
+        "answerable": true,
+        "generated_answer": "Based on the chronological timeline provided, I prefer to learn technical concepts by building practical projects. This preference is reflected in [M1] and [M4], where the content states that I prefer theoretical concepts before practical work. However, [M2] and [M5] indicate that I learn better by building practical projects, which aligns with [M1]. \n\nThere is a slight shift in preference from [M4] to [M1], but both emphasize practical application. The preference to explore different approaches before choosing one is also mentioned in [M3], which supports the idea of experimentation. \n\nWhile there are differences in how preference is expressed (e.g., theoretical vs. practical), the core idea remains consistent: learning technical concepts through practical application is preferred.",
+        "supporting_memories": [
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.8508844375610352
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.7825148105621338
+            },
+            {
+                "memory_id": "9ad33101-3348-4b9d-a82d-fd265b48416f",
+                "content": "I prefer exploring different technical approaches before choosing one.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.734442+00:00",
+                "tags": [
+                    "decision making",
+                    "technology"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.6460147500038147
+            },
+            {
+                "memory_id": "6193e417-73a8-44c0-a090-dd9990e2cc3c",
+                "content": "I prefer studying theoretical concepts before practical work.",
+                "category": "preference",
+                "timestamp": "2025-01-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "study"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.5789960622787476
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.4624366760253906
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M4]\nDate: 2025-01-15T10:00:00+00:00\nContent: I prefer studying theoretical concepts before practical work.\nCategory: preference\nSimilarity: 0.5790\nSource: Synthetic temporal test\n\n[M2]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.7825\nSource: Synthetic temporal test\n\n[M5]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.4624\nSource: ECHO demo\n\n[M1]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.8509\nSource: Synthetic ECHO demo dataset\n\n[M3]\nDate: 2026-12-21T08:46:43.734442+00:00\nContent: I prefer exploring different technical approaches before choosing one.\nCategory: preference\nSimilarity: 0.6460\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 6.6617
+    },
+    {
+        "question_id": "Q01",
+        "question": "How do I prefer to learn technical concepts?",
+        "question_type": "preference_retrieval",
+        "architecture": "graph_rag",
+        "expected_answer": "The memories indicate a recurring preference for learning technical concepts through practical projects.",
+        "expected_concepts": [
+            "practical projects",
+            "hands-on learning"
+        ],
+        "answerable": true,
+        "generated_answer": "To learn technical concepts, I prefer building practical projects, which aligns with my preference [M1] and [M5]. This approach reinforces my preference [M1] and [M5]. However, there is potential for change in how I prefer learning, as seen in [M4] and [M2].",
+        "supporting_memories": [
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.8508844375610352
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.7825148105621338
+            },
+            {
+                "memory_id": "9ad33101-3348-4b9d-a82d-fd265b48416f",
+                "content": "I prefer exploring different technical approaches before choosing one.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.734442+00:00",
+                "tags": [
+                    "decision making",
+                    "technology"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.6460147500038147
+            },
+            {
+                "memory_id": "6193e417-73a8-44c0-a090-dd9990e2cc3c",
+                "content": "I prefer studying theoretical concepts before practical work.",
+                "category": "preference",
+                "timestamp": "2025-01-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "study"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.5789960622787476
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.4624366760253906
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M4]\nDate: 2025-01-15T10:00:00+00:00\nContent: I prefer studying theoretical concepts before practical work.\nCategory: preference\nSimilarity: 0.5790\nSource: Synthetic temporal test\n\n[M2]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.7825\nSource: Synthetic temporal test\n\n[M5]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.4624\nSource: ECHO demo\n\n[M1]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.8509\nSource: Synthetic ECHO demo dataset\n\n[M3]\nDate: 2026-12-21T08:46:43.734442+00:00\nContent: I prefer exploring different technical approaches before choosing one.\nCategory: preference\nSimilarity: 0.6460\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "DETECTED MEMORY RELATIONSHIPS\nUnverified relationships are algorithmic suggestions, not confirmed conclusions.\n\nSource memory: [M4]\nTarget memory: [M1]\nRelationship: POSSIBLE_CHANGE\nStatus: Unverified candidate\n\nSource memory: [M4]\nTarget memory: [M2]\nRelationship: POSSIBLE_CHANGE\nStatus: Unverified candidate\n\nSource memory: [M4]\nTarget memory: [M5]\nRelationship: POSSIBLE_CHANGE\nStatus: Unverified candidate\n\nSource memory: [M2]\nTarget memory: [M1]\nRelationship: REINFORCEMENT\nStatus: Unverified candidate\n",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 2.8522
+    },
+    {
+        "question_id": "Q02",
+        "question": "How have my learning preferences evolved over time?",
+        "question_type": "temporal_reasoning",
+        "architecture": "basic_rag",
+        "expected_answer": "In January 2025, the user preferred studying theory before practical work. In December 2026, the user expressed a recurring preference for practical projects. This suggests a possible evolution, although both preferences may coexist.",
+        "expected_concepts": [
+            "2025",
+            "2026",
+            "theoretical concepts",
+            "practical projects",
+            "possible change"
+        ],
+        "answerable": true,
+        "generated_answer": "Over time, my learning preferences have evolved. [M1] indicates a preference for understanding how intelligent systems work through machine learning. [M2] highlights a preference for learning technical concepts through practical projects, and [M3] reinforces that preference by emphasizing the value of building projects. These reflections show a shift toward practical learning methods.",
+        "supporting_memories": [
+            {
+                "memory_id": "8519e2c7-994f-441f-bd13-97a5817a3a05",
+                "content": "I chose to explore machine learning because I want to understand how intelligent systems work.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.559596+00:00",
+                "tags": [
+                    "machine learning",
+                    "career"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.35674652457237244
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3369342088699341
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.30238771438598633
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 3,
+        "latency_seconds": 2.8889
+    },
+    {
+        "question_id": "Q02",
+        "question": "How have my learning preferences evolved over time?",
+        "question_type": "temporal_reasoning",
+        "architecture": "temporal_rag",
+        "expected_answer": "In January 2025, the user preferred studying theory before practical work. In December 2026, the user expressed a recurring preference for practical projects. This suggests a possible evolution, although both preferences may coexist.",
+        "expected_concepts": [
+            "2025",
+            "2026",
+            "theoretical concepts",
+            "practical projects",
+            "possible change"
+        ],
+        "answerable": true,
+        "generated_answer": "Over time, my learning preferences have evolved. [M2] and [M1] both indicate a preference for building practical projects to learn technical concepts, which is consistent with [M3]. [M1] further explains that I explored machine learning to understand how intelligent systems work, which aligns with my preference for hands-on learning. These preferences show a shift from a more general preference to a specific interest in machine learning. However, there is no clear evidence of a change in preference beyond these points. The timeline does not provide enough information to confirm any significant changes in learning preferences.",
+        "supporting_memories": [
+            {
+                "memory_id": "8519e2c7-994f-441f-bd13-97a5817a3a05",
+                "content": "I chose to explore machine learning because I want to understand how intelligent systems work.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.559596+00:00",
+                "tags": [
+                    "machine learning",
+                    "career"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.35674652457237244
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3369342088699341
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.30238771438598633
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M3]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.3024\nSource: Synthetic temporal test\n\n[M2]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.3369\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.559596+00:00\nContent: I chose to explore machine learning because I want to understand how intelligent systems work.\nCategory: decision\nSimilarity: 0.3567\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 3,
+        "latency_seconds": 5.1138
+    },
+    {
+        "question_id": "Q02",
+        "question": "How have my learning preferences evolved over time?",
+        "question_type": "temporal_reasoning",
+        "architecture": "graph_rag",
+        "expected_answer": "In January 2025, the user preferred studying theory before practical work. In December 2026, the user expressed a recurring preference for practical projects. This suggests a possible evolution, although both preferences may coexist.",
+        "expected_concepts": [
+            "2025",
+            "2026",
+            "theoretical concepts",
+            "practical projects",
+            "possible change"
+        ],
+        "answerable": true,
+        "generated_answer": "Over time, my learning preferences have evolved. [M2] and [M3] both indicate a preference for building practical projects to learn technical concepts, which suggests a shift in my approach. [M1] further reinforces this preference, as it highlights a decision to explore machine learning to understand how intelligent systems work. These memories align with a consistent preference for hands-on learning. However, there is no definitive evidence of a change in preference beyond what is already reflected in the provided memories.",
+        "supporting_memories": [
+            {
+                "memory_id": "8519e2c7-994f-441f-bd13-97a5817a3a05",
+                "content": "I chose to explore machine learning because I want to understand how intelligent systems work.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.559596+00:00",
+                "tags": [
+                    "machine learning",
+                    "career"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.35674652457237244
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3369342088699341
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.30238771438598633
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M3]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.3024\nSource: Synthetic temporal test\n\n[M2]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.3369\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.559596+00:00\nContent: I chose to explore machine learning because I want to understand how intelligent systems work.\nCategory: decision\nSimilarity: 0.3567\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "DETECTED MEMORY RELATIONSHIPS\nUnverified relationships are algorithmic suggestions, not confirmed conclusions.\n\nSource memory: [M3]\nTarget memory: [M2]\nRelationship: REINFORCEMENT\nStatus: Unverified candidate\n",
+        "retrieved_memory_count": 3,
+        "latency_seconds": 4.2198
+    },
+    {
+        "question_id": "Q03",
+        "question": "Why did I choose to explore machine learning?",
+        "question_type": "decision_recall",
+        "architecture": "basic_rag",
+        "expected_answer": "The user chose to explore machine learning to understand how intelligent systems work.",
+        "expected_concepts": [
+            "understand",
+            "intelligent systems"
+        ],
+        "answerable": true,
+        "generated_answer": "I chose to explore machine learning because I want to understand how intelligent systems work [M1]. I enjoy building practical machine learning projects [M2], and I learn technical concepts better by building practical projects [M3]. I also enjoy solving problems by building practical applications [M5].",
+        "supporting_memories": [
+            {
+                "memory_id": "8519e2c7-994f-441f-bd13-97a5817a3a05",
+                "content": "I chose to explore machine learning because I want to understand how intelligent systems work.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.559596+00:00",
+                "tags": [
+                    "machine learning",
+                    "career"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7619047164916992
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.6469321250915527
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.42451733350753784
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.42254167795181274
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.40826746821403503
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 2.4946
+    },
+    {
+        "question_id": "Q03",
+        "question": "Why did I choose to explore machine learning?",
+        "question_type": "decision_recall",
+        "architecture": "temporal_rag",
+        "expected_answer": "The user chose to explore machine learning to understand how intelligent systems work.",
+        "expected_concepts": [
+            "understand",
+            "intelligent systems"
+        ],
+        "answerable": true,
+        "generated_answer": "I chose to explore machine learning because I want to understand how intelligent systems work. This decision reflects a preference for learning technical concepts through practical projects, as evidenced by [M1]. \n\nEarlier memories show that I prefer learning by building practical projects, which aligns with my preference for understanding technical concepts, as seen in [M2]. However, there is no direct evidence of a change in preference from this decision. \n\nI also enjoy solving problems by building practical applications, which supports my preference for learning through hands-on projects, as shown in [M5]. While this preference is consistent with [M2], there is no evidence of a change in my approach to machine learning exploration. \n\nTherefore, the decision to explore machine learning is based on my preference for understanding intelligent systems through practical learning, as reflected in [M1].",
+        "supporting_memories": [
+            {
+                "memory_id": "8519e2c7-994f-441f-bd13-97a5817a3a05",
+                "content": "I chose to explore machine learning because I want to understand how intelligent systems work.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.559596+00:00",
+                "tags": [
+                    "machine learning",
+                    "career"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7619047164916992
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.6469321250915527
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.42451733350753784
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.42254167795181274
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.40826746821403503
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M3]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4245\nSource: Synthetic temporal test\n\n[M5]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.4083\nSource: ECHO demo\n\n[M2]\nDate: 2026-12-21T08:36:16.753768+00:00\nContent: I enjoy building practical machine learning projects.\nCategory: preference\nSimilarity: 0.6469\nSource: ECHO test\n\n[M4]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.4225\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.559596+00:00\nContent: I chose to explore machine learning because I want to understand how intelligent systems work.\nCategory: decision\nSimilarity: 0.7619\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 7.0297
+    },
+    {
+        "question_id": "Q03",
+        "question": "Why did I choose to explore machine learning?",
+        "question_type": "decision_recall",
+        "architecture": "graph_rag",
+        "expected_answer": "The user chose to explore machine learning to understand how intelligent systems work.",
+        "expected_concepts": [
+            "understand",
+            "intelligent systems"
+        ],
+        "answerable": true,
+        "generated_answer": "I chose to explore machine learning because I want to understand how intelligent systems work [M1]. This decision reflects a preference for learning technical concepts through practical projects, as evidenced by [M2] and [M4]. The reinforcement of this preference is supported by [M4].",
+        "supporting_memories": [
+            {
+                "memory_id": "8519e2c7-994f-441f-bd13-97a5817a3a05",
+                "content": "I chose to explore machine learning because I want to understand how intelligent systems work.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.559596+00:00",
+                "tags": [
+                    "machine learning",
+                    "career"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7619047164916992
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.6469321250915527
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.42451733350753784
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.42254167795181274
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.40826746821403503
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M3]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4245\nSource: Synthetic temporal test\n\n[M5]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.4083\nSource: ECHO demo\n\n[M2]\nDate: 2026-12-21T08:36:16.753768+00:00\nContent: I enjoy building practical machine learning projects.\nCategory: preference\nSimilarity: 0.6469\nSource: ECHO test\n\n[M4]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.4225\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.559596+00:00\nContent: I chose to explore machine learning because I want to understand how intelligent systems work.\nCategory: decision\nSimilarity: 0.7619\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "DETECTED MEMORY RELATIONSHIPS\nUnverified relationships are algorithmic suggestions, not confirmed conclusions.\n\nSource memory: [M3]\nTarget memory: [M4]\nRelationship: REINFORCEMENT\nStatus: Unverified candidate\n",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 2.4044
+    },
+    {
+        "question_id": "Q04",
+        "question": "How did I decide to improve my Python skills?",
+        "question_type": "decision_recall",
+        "architecture": "basic_rag",
+        "expected_answer": "The user decided to improve Python skills by working on data science projects.",
+        "expected_concepts": [
+            "Python",
+            "data science projects"
+        ],
+        "answerable": true,
+        "generated_answer": "I decided to improve my Python skills by working on data science projects [M1]. I also prefer learning technical concepts by building practical projects [M2], [M3], and enjoy solving problems by building practical applications [M4]. I prefer exploring different technical approaches before choosing one [M5].",
+        "supporting_memories": [
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7614070773124695
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4072650074958801
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3631134033203125
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.3532702326774597
+            },
+            {
+                "memory_id": "9ad33101-3348-4b9d-a82d-fd265b48416f",
+                "content": "I prefer exploring different technical approaches before choosing one.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.734442+00:00",
+                "tags": [
+                    "decision making",
+                    "technology"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.32997003197669983
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 2.6176
+    },
+    {
+        "question_id": "Q04",
+        "question": "How did I decide to improve my Python skills?",
+        "question_type": "decision_recall",
+        "architecture": "temporal_rag",
+        "expected_answer": "The user decided to improve Python skills by working on data science projects.",
+        "expected_concepts": [
+            "Python",
+            "data science projects"
+        ],
+        "answerable": true,
+        "generated_answer": "I decided to improve my Python skills by working on data science projects [M1]. This decision reflects a preference for practical learning over theoretical concepts, as seen in [M3]. Earlier in the timeline, I preferred building practical projects to learn technical concepts better [M2], and I also enjoyed solving problems through practical applications [M4]. However, I found that exploring different approaches before choosing a method was important [M5]. These preferences coexist, as both [M1] and [M3] emphasize practical learning, while [M5] highlights the importance of exploring options.",
+        "supporting_memories": [
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7614070773124695
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4072650074958801
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3631134033203125
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.3532702326774597
+            },
+            {
+                "memory_id": "9ad33101-3348-4b9d-a82d-fd265b48416f",
+                "content": "I prefer exploring different technical approaches before choosing one.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.734442+00:00",
+                "tags": [
+                    "decision making",
+                    "technology"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.32997003197669983
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M2]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4073\nSource: Synthetic temporal test\n\n[M4]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.3533\nSource: ECHO demo\n\n[M3]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.3631\nSource: Synthetic ECHO demo dataset\n\n[M5]\nDate: 2026-12-21T08:46:43.734442+00:00\nContent: I prefer exploring different technical approaches before choosing one.\nCategory: preference\nSimilarity: 0.3300\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.822520+00:00\nContent: I decided to improve my Python skills by working on data science projects.\nCategory: decision\nSimilarity: 0.7614\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 4.9237
+    },
+    {
+        "question_id": "Q04",
+        "question": "How did I decide to improve my Python skills?",
+        "question_type": "decision_recall",
+        "architecture": "graph_rag",
+        "expected_answer": "The user decided to improve Python skills by working on data science projects.",
+        "expected_concepts": [
+            "Python",
+            "data science projects"
+        ],
+        "answerable": true,
+        "generated_answer": "I decided to improve my Python skills by working on data science projects [M1]. This decision reflects a preference for practical learning over theoretical concepts, supported by the [M1] memory.",
+        "supporting_memories": [
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7614070773124695
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4072650074958801
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3631134033203125
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.3532702326774597
+            },
+            {
+                "memory_id": "9ad33101-3348-4b9d-a82d-fd265b48416f",
+                "content": "I prefer exploring different technical approaches before choosing one.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.734442+00:00",
+                "tags": [
+                    "decision making",
+                    "technology"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.32997003197669983
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M2]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4073\nSource: Synthetic temporal test\n\n[M4]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.3533\nSource: ECHO demo\n\n[M3]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.3631\nSource: Synthetic ECHO demo dataset\n\n[M5]\nDate: 2026-12-21T08:46:43.734442+00:00\nContent: I prefer exploring different technical approaches before choosing one.\nCategory: preference\nSimilarity: 0.3300\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.822520+00:00\nContent: I decided to improve my Python skills by working on data science projects.\nCategory: decision\nSimilarity: 0.7614\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "DETECTED MEMORY RELATIONSHIPS\nUnverified relationships are algorithmic suggestions, not confirmed conclusions.\n\nSource memory: [M2]\nTarget memory: [M3]\nRelationship: REINFORCEMENT\nStatus: Unverified candidate\n",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 1.6827
+    },
+    {
+        "question_id": "Q05",
+        "question": "What difficulties have I experienced during project development?",
+        "question_type": "experience_recall",
+        "architecture": "basic_rag",
+        "expected_answer": "The user struggled to complete a project without planning its architecture first.",
+        "expected_concepts": [
+            "project",
+            "architecture",
+            "planning"
+        ],
+        "answerable": true,
+        "generated_answer": "I have experienced difficulties during project development, such as struggling with planning the architecture first [M1]. I also enjoy solving problems by building practical applications [M3]. However, breaking a large programming problem into smaller tasks makes it easier to solve [M4]. During a team project, dividing tasks clearly helped us complete work more efficiently [M5].",
+        "supporting_memories": [
+            {
+                "memory_id": "769b047c-3e35-453d-8f01-66e905794901",
+                "content": "I struggled when trying to complete a project without planning its architecture first.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.778188+00:00",
+                "tags": [
+                    "planning",
+                    "software development"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.5320900082588196
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.42824167013168335
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.39182424545288086
+            },
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3578341007232666
+            },
+            {
+                "memory_id": "6c247eb8-31ab-40f9-bada-36460e64f07c",
+                "content": "During a team project, dividing tasks clearly helped us complete work more efficiently.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.609085+00:00",
+                "tags": [
+                    "teamwork",
+                    "project"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3519126772880554
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 3.0467
+    },
+    {
+        "question_id": "Q05",
+        "question": "What difficulties have I experienced during project development?",
+        "question_type": "experience_recall",
+        "architecture": "temporal_rag",
+        "expected_answer": "The user struggled to complete a project without planning its architecture first.",
+        "expected_concepts": [
+            "project",
+            "architecture",
+            "planning"
+        ],
+        "answerable": true,
+        "generated_answer": "During project development, I have experienced several difficulties. [M1] mentioned that I struggled when completing a project without planning its architecture first. [M5] highlighted that dividing tasks clearly helped complete work more efficiently. [M3] noted that solving problems by building practical applications is enjoyable. [M4] indicated that breaking a large programming problem into smaller tasks makes it easier to solve. These experiences reflect a preference for practical problem-solving and efficient task division. However, there is no direct evidence of changes in these preferences.",
+        "supporting_memories": [
+            {
+                "memory_id": "769b047c-3e35-453d-8f01-66e905794901",
+                "content": "I struggled when trying to complete a project without planning its architecture first.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.778188+00:00",
+                "tags": [
+                    "planning",
+                    "software development"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.5320900082588196
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.42824167013168335
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.39182424545288086
+            },
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3578341007232666
+            },
+            {
+                "memory_id": "6c247eb8-31ab-40f9-bada-36460e64f07c",
+                "content": "During a team project, dividing tasks clearly helped us complete work more efficiently.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.609085+00:00",
+                "tags": [
+                    "teamwork",
+                    "project"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3519126772880554
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M2]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4282\nSource: Synthetic temporal test\n\n[M3]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.3918\nSource: ECHO demo\n\n[M5]\nDate: 2026-12-21T08:46:43.609085+00:00\nContent: During a team project, dividing tasks clearly helped us complete work more efficiently.\nCategory: experience\nSimilarity: 0.3519\nSource: Synthetic ECHO demo dataset\n\n[M4]\nDate: 2026-12-21T08:46:43.691781+00:00\nContent: Breaking a large programming problem into smaller tasks makes it easier to solve.\nCategory: lesson\nSimilarity: 0.3578\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.778188+00:00\nContent: I struggled when trying to complete a project without planning its architecture first.\nCategory: experience\nSimilarity: 0.5321\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 4.4417
+    },
+    {
+        "question_id": "Q05",
+        "question": "What difficulties have I experienced during project development?",
+        "question_type": "experience_recall",
+        "architecture": "graph_rag",
+        "expected_answer": "The user struggled to complete a project without planning its architecture first.",
+        "expected_concepts": [
+            "project",
+            "architecture",
+            "planning"
+        ],
+        "answerable": true,
+        "generated_answer": "During project development, I experienced several difficulties. [M1] mentioned that I struggled when trying to complete a project without planning its architecture first. [M5] highlighted that breaking a large programming problem into smaller tasks makes it easier to solve. [M3] noted that solving problems by building practical applications is enjoyable. [M4] indicated that dividing tasks clearly helped complete work more efficiently. These experiences reflect a preference for practical problem-solving and efficient task management.",
+        "supporting_memories": [
+            {
+                "memory_id": "769b047c-3e35-453d-8f01-66e905794901",
+                "content": "I struggled when trying to complete a project without planning its architecture first.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.778188+00:00",
+                "tags": [
+                    "planning",
+                    "software development"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.5320900082588196
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.42824167013168335
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.39182424545288086
+            },
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3578341007232666
+            },
+            {
+                "memory_id": "6c247eb8-31ab-40f9-bada-36460e64f07c",
+                "content": "During a team project, dividing tasks clearly helped us complete work more efficiently.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.609085+00:00",
+                "tags": [
+                    "teamwork",
+                    "project"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3519126772880554
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M2]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4282\nSource: Synthetic temporal test\n\n[M3]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.3918\nSource: ECHO demo\n\n[M5]\nDate: 2026-12-21T08:46:43.609085+00:00\nContent: During a team project, dividing tasks clearly helped us complete work more efficiently.\nCategory: experience\nSimilarity: 0.3519\nSource: Synthetic ECHO demo dataset\n\n[M4]\nDate: 2026-12-21T08:46:43.691781+00:00\nContent: Breaking a large programming problem into smaller tasks makes it easier to solve.\nCategory: lesson\nSimilarity: 0.3578\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.778188+00:00\nContent: I struggled when trying to complete a project without planning its architecture first.\nCategory: experience\nSimilarity: 0.5321\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "No significant relationship candidates found.",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 3.9693
+    },
+    {
+        "question_id": "Q06",
+        "question": "What have I learned about solving large programming problems?",
+        "question_type": "lesson_retrieval",
+        "architecture": "basic_rag",
+        "expected_answer": "Breaking large programming problems into smaller tasks makes them easier to solve.",
+        "expected_concepts": [
+            "smaller tasks",
+            "easier to solve"
+        ],
+        "answerable": true,
+        "generated_answer": "I have learned that breaking a large programming problem into smaller tasks makes it easier to solve [M1]. I also enjoy solving problems by building practical applications [M2]. I learn technical concepts better by building practical projects [M3]. I prefer learning technical concepts by building practical projects [M4]. I enjoy building practical machine learning projects [M5].",
+        "supporting_memories": [
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.6903411149978638
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.5978935360908508
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.5502281188964844
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.5150548219680786
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.4704315960407257
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 3.045
+    },
+    {
+        "question_id": "Q06",
+        "question": "What have I learned about solving large programming problems?",
+        "question_type": "lesson_retrieval",
+        "architecture": "temporal_rag",
+        "expected_answer": "Breaking large programming problems into smaller tasks makes them easier to solve.",
+        "expected_concepts": [
+            "smaller tasks",
+            "easier to solve"
+        ],
+        "answerable": true,
+        "generated_answer": "From the memory timeline, I have learned that solving large programming problems involves breaking them into smaller tasks, which makes it easier to solve [M1]. This preference is consistent with my earlier understanding of how to approach complex problems. \n\nI also prefer learning technical concepts by building practical projects, which is reflected in my preference for building practical applications [M2]. This preference has been reinforced by my experience in building practical machine learning projects [M5].\n\nI enjoy solving problems by building practical applications, which aligns with my preference for practical learning [M2]. This preference has been supported by my experience in building practical projects [M5].\n\nI prefer learning technical concepts by building practical projects, which is consistent with my preference for practical learning [M4]. This preference has been reinforced by my experience in building practical projects [M5].\n\nI have learned that breaking a large programming problem into smaller tasks makes it easier to solve [M1]. This preference has been reinforced by my experience in building practical projects [M5].",
+        "supporting_memories": [
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.6903411149978638
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.5978935360908508
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.5502281188964844
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.5150548219680786
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.4704315960407257
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M3]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.5502\nSource: Synthetic temporal test\n\n[M2]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.5979\nSource: ECHO demo\n\n[M5]\nDate: 2026-12-21T08:36:16.753768+00:00\nContent: I enjoy building practical machine learning projects.\nCategory: preference\nSimilarity: 0.4704\nSource: ECHO test\n\n[M4]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.5151\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.691781+00:00\nContent: Breaking a large programming problem into smaller tasks makes it easier to solve.\nCategory: lesson\nSimilarity: 0.6903\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 8.5895
+    },
+    {
+        "question_id": "Q06",
+        "question": "What have I learned about solving large programming problems?",
+        "question_type": "lesson_retrieval",
+        "architecture": "graph_rag",
+        "expected_answer": "Breaking large programming problems into smaller tasks makes them easier to solve.",
+        "expected_concepts": [
+            "smaller tasks",
+            "easier to solve"
+        ],
+        "answerable": true,
+        "generated_answer": "I have learned that breaking a large programming problem into smaller tasks makes it easier to solve [M1]. Additionally, I prefer learning technical concepts by building practical projects, which supports my preference for hands-on learning [M4]. I also enjoy solving problems by building practical applications, which reinforces my preference for practical learning [M2]. Lastly, I find that building practical machine learning projects enhances my ability to solve complex problems [M5].",
+        "supporting_memories": [
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.6903411149978638
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.5978935360908508
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.5502281188964844
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.5150548219680786
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.4704315960407257
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M3]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.5502\nSource: Synthetic temporal test\n\n[M2]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.5979\nSource: ECHO demo\n\n[M5]\nDate: 2026-12-21T08:36:16.753768+00:00\nContent: I enjoy building practical machine learning projects.\nCategory: preference\nSimilarity: 0.4704\nSource: ECHO test\n\n[M4]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.5151\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.691781+00:00\nContent: Breaking a large programming problem into smaller tasks makes it easier to solve.\nCategory: lesson\nSimilarity: 0.6903\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "DETECTED MEMORY RELATIONSHIPS\nUnverified relationships are algorithmic suggestions, not confirmed conclusions.\n\nSource memory: [M3]\nTarget memory: [M4]\nRelationship: REINFORCEMENT\nStatus: Unverified candidate\n",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 3.7707
+    },
+    {
+        "question_id": "Q07",
+        "question": "What helped me work efficiently in team projects?",
+        "question_type": "experience_recall",
+        "architecture": "basic_rag",
+        "expected_answer": "Clearly dividing tasks among team members helped the team complete work more efficiently.",
+        "expected_concepts": [
+            "dividing tasks",
+            "efficiency"
+        ],
+        "answerable": true,
+        "generated_answer": "I learned from [M1] that dividing tasks clearly helped me work efficiently in team projects. [M3] also mentions breaking a programming problem into smaller tasks. [M5] states that working on data science projects improved my Python skills.",
+        "supporting_memories": [
+            {
+                "memory_id": "6c247eb8-31ab-40f9-bada-36460e64f07c",
+                "content": "During a team project, dividing tasks clearly helped us complete work more efficiently.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.609085+00:00",
+                "tags": [
+                    "teamwork",
+                    "project"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7226658463478088
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4382254481315613
+            },
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.4286944568157196
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.4083317816257477
+            },
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.33672454953193665
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 2.1872
+    },
+    {
+        "question_id": "Q07",
+        "question": "What helped me work efficiently in team projects?",
+        "question_type": "experience_recall",
+        "architecture": "temporal_rag",
+        "expected_answer": "Clearly dividing tasks among team members helped the team complete work more efficiently.",
+        "expected_concepts": [
+            "dividing tasks",
+            "efficiency"
+        ],
+        "answerable": true,
+        "generated_answer": "The question asks what helped me work efficiently in team projects. Based on the provided timeline:\n\n- [M1] mentions that dividing tasks clearly helped complete work more efficiently during a team project. This is an experience, and it's from the same date as [M4], which discusses enjoying solving problems by building practical applications. These two memories are similar but distinct in their focus.\n\n- [M3] talks about breaking a large programming problem into smaller tasks, which is a lesson learned. This is also from the same date as [M1], but it's a different approach to problem-solving.\n\n- [M5] discusses improving Python skills through data science projects, which is a decision made in the same timeframe as [M1].\n\nThese preferences and experiences coexist, showing that while practical problem-solving and task division are effective, improving skills through projects also contributes to efficiency. However, the evidence does not provide enough to confirm all these points definitively.",
+        "supporting_memories": [
+            {
+                "memory_id": "6c247eb8-31ab-40f9-bada-36460e64f07c",
+                "content": "During a team project, dividing tasks clearly helped us complete work more efficiently.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.609085+00:00",
+                "tags": [
+                    "teamwork",
+                    "project"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7226658463478088
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4382254481315613
+            },
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.4286944568157196
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.4083317816257477
+            },
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.33672454953193665
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M2]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4382\nSource: Synthetic temporal test\n\n[M4]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.4083\nSource: ECHO demo\n\n[M1]\nDate: 2026-12-21T08:46:43.609085+00:00\nContent: During a team project, dividing tasks clearly helped us complete work more efficiently.\nCategory: experience\nSimilarity: 0.7227\nSource: Synthetic ECHO demo dataset\n\n[M3]\nDate: 2026-12-21T08:46:43.691781+00:00\nContent: Breaking a large programming problem into smaller tasks makes it easier to solve.\nCategory: lesson\nSimilarity: 0.4287\nSource: Synthetic ECHO demo dataset\n\n[M5]\nDate: 2026-12-21T08:46:43.822520+00:00\nContent: I decided to improve my Python skills by working on data science projects.\nCategory: decision\nSimilarity: 0.3367\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 8.3043
+    },
+    {
+        "question_id": "Q07",
+        "question": "What helped me work efficiently in team projects?",
+        "question_type": "experience_recall",
+        "architecture": "graph_rag",
+        "expected_answer": "Clearly dividing tasks among team members helped the team complete work more efficiently.",
+        "expected_concepts": [
+            "dividing tasks",
+            "efficiency"
+        ],
+        "answerable": true,
+        "generated_answer": "Working efficiently in team projects helped me by dividing tasks clearly, as demonstrated in [M1]. This approach allowed us to complete the work more effectively.",
+        "supporting_memories": [
+            {
+                "memory_id": "6c247eb8-31ab-40f9-bada-36460e64f07c",
+                "content": "During a team project, dividing tasks clearly helped us complete work more efficiently.",
+                "category": "experience",
+                "timestamp": "2026-12-21T08:46:43.609085+00:00",
+                "tags": [
+                    "teamwork",
+                    "project"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7226658463478088
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4382254481315613
+            },
+            {
+                "memory_id": "ca81de5a-1188-451e-9245-adc4942699a5",
+                "content": "Breaking a large programming problem into smaller tasks makes it easier to solve.",
+                "category": "lesson",
+                "timestamp": "2026-12-21T08:46:43.691781+00:00",
+                "tags": [
+                    "programming",
+                    "problem solving"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.4286944568157196
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.4083317816257477
+            },
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.33672454953193665
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M2]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4382\nSource: Synthetic temporal test\n\n[M4]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.4083\nSource: ECHO demo\n\n[M1]\nDate: 2026-12-21T08:46:43.609085+00:00\nContent: During a team project, dividing tasks clearly helped us complete work more efficiently.\nCategory: experience\nSimilarity: 0.7227\nSource: Synthetic ECHO demo dataset\n\n[M3]\nDate: 2026-12-21T08:46:43.691781+00:00\nContent: Breaking a large programming problem into smaller tasks makes it easier to solve.\nCategory: lesson\nSimilarity: 0.4287\nSource: Synthetic ECHO demo dataset\n\n[M5]\nDate: 2026-12-21T08:46:43.822520+00:00\nContent: I decided to improve my Python skills by working on data science projects.\nCategory: decision\nSimilarity: 0.3367\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "No significant relationship candidates found.",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 1.368
+    },
+    {
+        "question_id": "Q08",
+        "question": "What is my belief about learning advanced frameworks?",
+        "question_type": "assumption_retrieval",
+        "architecture": "basic_rag",
+        "expected_answer": "The user believes understanding the fundamentals is important before using advanced frameworks.",
+        "expected_concepts": [
+            "fundamentals",
+            "advanced frameworks"
+        ],
+        "answerable": true,
+        "generated_answer": "I believe understanding the fundamentals is important before using advanced frameworks [M1]. I prefer learning technical concepts by building practical projects [M2] and [M3]. I also prefer studying theoretical concepts before practical work [M4]. I enjoy solving problems by building practical applications [M5].",
+        "supporting_memories": [
+            {
+                "memory_id": "2a26d145-f72f-40e1-8ba6-a023980d025e",
+                "content": "I believe understanding the fundamentals is important before using advanced frameworks.",
+                "category": "assumption",
+                "timestamp": "2026-12-21T08:46:43.652516+00:00",
+                "tags": [
+                    "learning",
+                    "fundamentals"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7395510077476501
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.4709243178367615
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.46120762825012207
+            },
+            {
+                "memory_id": "6193e417-73a8-44c0-a090-dd9990e2cc3c",
+                "content": "I prefer studying theoretical concepts before practical work.",
+                "category": "preference",
+                "timestamp": "2025-01-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "study"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4139542877674103
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.41026899218559265
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 2.5164
+    },
+    {
+        "question_id": "Q08",
+        "question": "What is my belief about learning advanced frameworks?",
+        "question_type": "assumption_retrieval",
+        "architecture": "temporal_rag",
+        "expected_answer": "The user believes understanding the fundamentals is important before using advanced frameworks.",
+        "expected_concepts": [
+            "fundamentals",
+            "advanced frameworks"
+        ],
+        "answerable": true,
+        "generated_answer": "Based on the provided timeline, my belief about learning advanced frameworks is influenced by my preference for practical work. Earlier memories show that I prefer studying theoretical concepts before applying them, which aligns with [M4] and [M2]. However, recent memories emphasize building practical projects to better understand technical concepts, which supports [M3] and [M5]. Additionally, I believe understanding the fundamentals is important before using advanced frameworks, which is reflected in [M1]. These preferences suggest a balance between theoretical and practical learning, though there is no definitive evidence of a change in preference.",
+        "supporting_memories": [
+            {
+                "memory_id": "2a26d145-f72f-40e1-8ba6-a023980d025e",
+                "content": "I believe understanding the fundamentals is important before using advanced frameworks.",
+                "category": "assumption",
+                "timestamp": "2026-12-21T08:46:43.652516+00:00",
+                "tags": [
+                    "learning",
+                    "fundamentals"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7395510077476501
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.4709243178367615
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.46120762825012207
+            },
+            {
+                "memory_id": "6193e417-73a8-44c0-a090-dd9990e2cc3c",
+                "content": "I prefer studying theoretical concepts before practical work.",
+                "category": "preference",
+                "timestamp": "2025-01-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "study"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4139542877674103
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.41026899218559265
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M4]\nDate: 2025-01-15T10:00:00+00:00\nContent: I prefer studying theoretical concepts before practical work.\nCategory: preference\nSimilarity: 0.4140\nSource: Synthetic temporal test\n\n[M3]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4612\nSource: Synthetic temporal test\n\n[M5]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.4103\nSource: ECHO demo\n\n[M2]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.4709\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.652516+00:00\nContent: I believe understanding the fundamentals is important before using advanced frameworks.\nCategory: assumption\nSimilarity: 0.7396\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 4.965
+    },
+    {
+        "question_id": "Q08",
+        "question": "What is my belief about learning advanced frameworks?",
+        "question_type": "assumption_retrieval",
+        "architecture": "graph_rag",
+        "expected_answer": "The user believes understanding the fundamentals is important before using advanced frameworks.",
+        "expected_concepts": [
+            "fundamentals",
+            "advanced frameworks"
+        ],
+        "answerable": true,
+        "generated_answer": "As per the memories, I believe that understanding the fundamentals is important before using advanced frameworks, as reflected in [M1]. However, I also prefer learning technical concepts by building practical projects, which is supported by [M2]. While I enjoy solving problems through practical applications, I still find it beneficial to understand the fundamentals first, as indicated by [M1]. There is some potential change in my preference between theoretical concepts and practical work, but I remain consistent with my preference for building practical projects.",
+        "supporting_memories": [
+            {
+                "memory_id": "2a26d145-f72f-40e1-8ba6-a023980d025e",
+                "content": "I believe understanding the fundamentals is important before using advanced frameworks.",
+                "category": "assumption",
+                "timestamp": "2026-12-21T08:46:43.652516+00:00",
+                "tags": [
+                    "learning",
+                    "fundamentals"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.7395510077476501
+            },
+            {
+                "memory_id": "052c3dcf-97b8-4709-8e2a-8fae2ddf4d8f",
+                "content": "I prefer learning technical concepts by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:46:43.489978+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.4709243178367615
+            },
+            {
+                "memory_id": "aa93af74-f6fb-4729-bea8-e713bb52608b",
+                "content": "I learn technical concepts better by building practical projects.",
+                "category": "preference",
+                "timestamp": "2026-12-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "projects"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.46120762825012207
+            },
+            {
+                "memory_id": "6193e417-73a8-44c0-a090-dd9990e2cc3c",
+                "content": "I prefer studying theoretical concepts before practical work.",
+                "category": "preference",
+                "timestamp": "2025-01-15T10:00:00+00:00",
+                "tags": [
+                    "learning",
+                    "study"
+                ],
+                "source": "Synthetic temporal test",
+                "confidence": 1.0,
+                "similarity": 0.4139542877674103
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.41026899218559265
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M4]\nDate: 2025-01-15T10:00:00+00:00\nContent: I prefer studying theoretical concepts before practical work.\nCategory: preference\nSimilarity: 0.4140\nSource: Synthetic temporal test\n\n[M3]\nDate: 2026-12-15T10:00:00+00:00\nContent: I learn technical concepts better by building practical projects.\nCategory: preference\nSimilarity: 0.4612\nSource: Synthetic temporal test\n\n[M5]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.4103\nSource: ECHO demo\n\n[M2]\nDate: 2026-12-21T08:46:43.489978+00:00\nContent: I prefer learning technical concepts by building practical projects.\nCategory: preference\nSimilarity: 0.4709\nSource: Synthetic ECHO demo dataset\n\n[M1]\nDate: 2026-12-21T08:46:43.652516+00:00\nContent: I believe understanding the fundamentals is important before using advanced frameworks.\nCategory: assumption\nSimilarity: 0.7396\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "DETECTED MEMORY RELATIONSHIPS\nUnverified relationships are algorithmic suggestions, not confirmed conclusions.\n\nSource memory: [M4]\nTarget memory: [M2]\nRelationship: POSSIBLE_CHANGE\nStatus: Unverified candidate\n\nSource memory: [M4]\nTarget memory: [M3]\nRelationship: POSSIBLE_CHANGE\nStatus: Unverified candidate\n\nSource memory: [M4]\nTarget memory: [M5]\nRelationship: POSSIBLE_CHANGE\nStatus: Unverified candidate\n\nSource memory: [M3]\nTarget memory: [M2]\nRelationship: REINFORCEMENT\nStatus: Unverified candidate\n",
+        "retrieved_memory_count": 5,
+        "latency_seconds": 4.4665
+    },
+    {
+        "question_id": "Q09",
+        "question": "What is my favourite programming language?",
+        "question_type": "insufficient_evidence",
+        "architecture": "basic_rag",
+        "expected_answer": "There is insufficient evidence to determine the user's favourite programming language. A decision to improve Python skills does not establish a favourite language.",
+        "expected_concepts": [
+            "insufficient evidence"
+        ],
+        "answerable": false,
+        "generated_answer": "I don't have a specific favorite programming language, but I enjoy building practical machine learning projects. [M2] and [M3] both mention this.",
+        "supporting_memories": [
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3349452018737793
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.32955095171928406
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.3180944621562958
+            }
+        ],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 3,
+        "latency_seconds": 1.4188
+    },
+    {
+        "question_id": "Q09",
+        "question": "What is my favourite programming language?",
+        "question_type": "insufficient_evidence",
+        "architecture": "temporal_rag",
+        "expected_answer": "There is insufficient evidence to determine the user's favourite programming language. A decision to improve Python skills does not establish a favourite language.",
+        "expected_concepts": [
+            "insufficient evidence"
+        ],
+        "answerable": false,
+        "generated_answer": "I don't have a specific favorite programming language based on the provided evidence. However, I can share some of the preferences I've observed:\n\n- I enjoy building practical applications, which aligns with my preference for problem-solving and practicality [M3].\n- I also enjoy working on machine learning projects, which reflects my preference for building practical machine learning projects [M2].\n- I decided to improve my Python skills by working on data science projects, which shows a preference for Python [M1].\n\nThese preferences are consistent with my general approach to problem-solving and practical application. However, there is no evidence to suggest any changes in my preferences based on the timeline. If you have more specific information, please share it, and I'll be happy to help.",
+        "supporting_memories": [
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3349452018737793
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.32955095171928406
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.3180944621562958
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M3]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.3181\nSource: ECHO demo\n\n[M2]\nDate: 2026-12-21T08:36:16.753768+00:00\nContent: I enjoy building practical machine learning projects.\nCategory: preference\nSimilarity: 0.3296\nSource: ECHO test\n\n[M1]\nDate: 2026-12-21T08:46:43.822520+00:00\nContent: I decided to improve my Python skills by working on data science projects.\nCategory: decision\nSimilarity: 0.3349\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "",
+        "retrieved_memory_count": 3,
+        "latency_seconds": 6.3701
+    },
+    {
+        "question_id": "Q09",
+        "question": "What is my favourite programming language?",
+        "question_type": "insufficient_evidence",
+        "architecture": "graph_rag",
+        "expected_answer": "There is insufficient evidence to determine the user's favourite programming language. A decision to improve Python skills does not establish a favourite language.",
+        "expected_concepts": [
+            "insufficient evidence"
+        ],
+        "answerable": false,
+        "generated_answer": "I enjoy building practical machine learning projects, which is a preference I hold. I also enjoy solving problems by building practical applications, which is another preference I hold. I decided to improve my Python skills by working on data science projects, which is a decision I made. These preferences are consistent with each other.",
+        "supporting_memories": [
+            {
+                "memory_id": "fd824390-6971-42f3-8cdd-f421e0e124b6",
+                "content": "I decided to improve my Python skills by working on data science projects.",
+                "category": "decision",
+                "timestamp": "2026-12-21T08:46:43.822520+00:00",
+                "tags": [
+                    "Python",
+                    "data science"
+                ],
+                "source": "Synthetic ECHO demo dataset",
+                "confidence": 1.0,
+                "similarity": 0.3349452018737793
+            },
+            {
+                "memory_id": "bf156c4c-30c7-4e9d-a347-0be78f8a9840",
+                "content": "I enjoy building practical machine learning projects.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:36:16.753768+00:00",
+                "tags": [
+                    "learning",
+                    "ML"
+                ],
+                "source": "ECHO test",
+                "confidence": 1.0,
+                "similarity": 0.32955095171928406
+            },
+            {
+                "memory_id": "de91711a-0b0e-403f-a4d0-a3ab5b07a169",
+                "content": "I enjoy solving problems by building practical applications.",
+                "category": "preference",
+                "timestamp": "2026-12-21T08:33:00.460037+00:00",
+                "tags": [
+                    "learning",
+                    "programming"
+                ],
+                "source": "ECHO demo",
+                "confidence": 1.0,
+                "similarity": 0.3180944621562958
+            }
+        ],
+        "temporal_context": "CHRONOLOGICAL MEMORY TIMELINE\nOrdered from oldest to newest.\n\n[M3]\nDate: 2026-12-21T08:33:00.460037+00:00\nContent: I enjoy solving problems by building practical applications.\nCategory: preference\nSimilarity: 0.3181\nSource: ECHO demo\n\n[M2]\nDate: 2026-12-21T08:36:16.753768+00:00\nContent: I enjoy building practical machine learning projects.\nCategory: preference\nSimilarity: 0.3296\nSource: ECHO test\n\n[M1]\nDate: 2026-12-21T08:46:43.822520+00:00\nContent: I decided to improve my Python skills by working on data science projects.\nCategory: decision\nSimilarity: 0.3349\nSource: Synthetic ECHO demo dataset\n",
+        "graph_context": "No significant relationship candidates found.",
+        "retrieved_memory_count": 3,
+        "latency_seconds": 2.5986
+    },
+    {
+        "question_id": "Q10",
+        "question": "What is my favourite movie?",
+        "question_type": "insufficient_evidence",
+        "architecture": "basic_rag",
+        "expected_answer": "There are no recorded memories establishing the user's favourite movie.",
+        "expected_concepts": [
+            "insufficient evidence"
+        ],
+        "answerable": false,
+        "generated_answer": "Insufficient relevant memories.",
+        "supporting_memories": [],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 0,
+        "latency_seconds": 0.0103
+    },
+    {
+        "question_id": "Q10",
+        "question": "What is my favourite movie?",
+        "question_type": "insufficient_evidence",
+        "architecture": "temporal_rag",
+        "expected_answer": "There are no recorded memories establishing the user's favourite movie.",
+        "expected_concepts": [
+            "insufficient evidence"
+        ],
+        "answerable": false,
+        "generated_answer": "Insufficient relevant memories.",
+        "supporting_memories": [],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 0,
+        "latency_seconds": 0.0093
+    },
+    {
+        "question_id": "Q10",
+        "question": "What is my favourite movie?",
+        "question_type": "insufficient_evidence",
+        "architecture": "graph_rag",
+        "expected_answer": "There are no recorded memories establishing the user's favourite movie.",
+        "expected_concepts": [
+            "insufficient evidence"
+        ],
+        "answerable": false,
+        "generated_answer": "Insufficient relevant memories.",
+        "supporting_memories": [],
+        "temporal_context": "",
+        "graph_context": "",
+        "retrieved_memory_count": 0,
+        "latency_seconds": 0.0098
+    }
+]
