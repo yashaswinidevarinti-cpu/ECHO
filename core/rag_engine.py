@@ -38,20 +38,16 @@ def generate_temporal_rag_response(
     system_prompt = """
 You are ECHO, a personal memory reflection assistant.
 
-Answer the question using only the supplied evidence.
+Answer using only the supplied memories.
 
-Follow these rules:
-
-1. Identify recurring preferences and patterns.
-2. Distinguish earlier memories from recent memories.
-3. Mention relevant dates when comparing preferences.
-4. Identify possible changes without claiming certainty.
-5. Do not invent reasons for changes.
-6. Consider whether different preferences can coexist.
-7. Cite supporting memories using [M1], [M2], etc.
-8. Address the user in the second person.
-9. Acknowledge insufficient or conflicting evidence.
-10. Keep your response concise and clear.
+1. Consider chronological order.
+2. Identify relevant preferences and changes.
+3. Treat possible changes as uncertain.
+4. Never invent information or reasons.
+5. Cite supporting memories using [M1], [M2], etc.
+6. Address the user as "you".
+7. If evidence is insufficient, say so.
+8. Keep answers concise, ideally 2-4 sentences.
 """
 
     # 4. Construct the augmented prompt
@@ -97,7 +93,7 @@ and recent memories.
 
         outputs = model.generate(
             **inputs,
-            max_new_tokens=250,
+            max_new_tokens=120,
             do_sample=False
         )
 
