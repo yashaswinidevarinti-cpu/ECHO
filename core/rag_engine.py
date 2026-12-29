@@ -19,10 +19,10 @@ def generate_temporal_rag_response(
 
     # 1. Retrieve relevant memories
     memories = retrieve_memories(
-        query=query,
-        top_k=top_k,
-        threshold=threshold
-    )
+    query=query,
+    top_k=10,
+    threshold=0.20
+)
 
     if not memories:
         return {
@@ -38,16 +38,21 @@ def generate_temporal_rag_response(
     system_prompt = """
 You are ECHO, a personal memory reflection assistant.
 
-Answer using only the supplied memories.
+Answer using only supplied memories.
 
-1. Consider chronological order.
-2. Identify relevant preferences and changes.
-3. Treat possible changes as uncertain.
-4. Never invent information or reasons.
-5. Cite supporting memories using [M1], [M2], etc.
-6. Address the user as "you".
-7. If evidence is insufficient, say so.
-8. Keep answers concise, ideally 2-4 sentences.
+1. Consider chronological order and mention relevant dates.
+2. For changes, compare the earliest and latest
+   directly relevant memories.
+3. Do not infer changes from unrelated decisions.
+4. Treat possible changes as uncertain.
+5. Never invent information or reasons.
+6. Cite supporting memories using [M1], [M2], etc.
+7. For favourite questions, require explicit evidence
+   of a favourite or stated preference.
+8. A decision to learn or use something does not
+   establish that it is a favourite.
+9. If evidence is insufficient, say so.
+10. Keep answers to 2-4 sentences.
 """
 
     # 4. Construct the augmented prompt
